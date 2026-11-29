@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "deepseek-math-v2",
+    "cat": "ai",
+    "date": "2026-11-27",
+    "flash": true,
+    "title": "DeepSeek、「DeepSeekMath-V2」を公開 証明を書いて自分で採点する数学AI、プットナムで118/120",
+    "summary": "DeepSeekが11月27日に公開した数学の証明に特化したモデル。証明を書く生成器と採点する検証器を組み合わせた自己検証の仕組みで、プットナム2024は118/120、IMO 2025とCMO 2024は金メダル級としています（いずれもDeepSeek自身の報告で、計算量を増やした条件）。土台はDeepSeek-V3.2-Expで、重み・論文・コードをApache 2.0で公開。公式のチャット画面やAPIはありません。",
+    "kw": "deepseek math-v2 数学 証明 検証器 プットナム imo オープンウェイト apache v3.2-exp 定理"
+  },
+  {
     "slug": "tencent-hy3d-3-6",
     "cat": "ai",
     "date": "2026-11-27",
