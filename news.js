@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "tencent-hy3d-3-6",
+    "cat": "ai",
+    "date": "2026-11-27",
+    "flash": true,
+    "title": "Tencent、「Hy3D 3.6」を発表 文章や画像から200万面の3Dモデル、8KのPBRテクスチャに対応",
+    "summary": "Tencentの混元チームが11月27日に発表した3D生成モデル。文章や1枚の参考画像から、ゲームや映画の制作現場で使える水準の3Dアセットを作ることを狙い、面数は最大200万面、テクスチャは最大8K、PBRマテリアルに対応します。Tencent CloudのToken HubでAPI提供され、MioraやLAP、WorkRallyにも組み込まれています。Web制作サービスでは1日5回まで無料で試せます。重みの公開は発表されていません。",
+    "kw": "tencent hy3d hunyuan 3d生成 3dモデル pbr 高ポリゴン テクスチャ 8k token hub miora lap workrally"
+  },
+  {
     "slug": "nvidia-southeast-asia-server-halt",
     "cat": "info",
     "date": "2026-11-26",
