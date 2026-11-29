@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "robbyant-lingbot-map-2-navi",
+    "cat": "ai",
+    "date": "2026-11-27",
+    "flash": true,
+    "title": "Ant GroupのRobbyant、ロボット用「LingBot-Map 2.0」と「LingBot-Navi」を公開 地図のズレを約85%減らし、場所を覚えて動く",
+    "summary": "Ant Group傘下のRobbyantが11月27日に公開した、ロボットの移動に関わる2つのモデル。LingBot-Map 2.0は5.2kmの市街地走行で地図のズレを31.12mから4.72mへ約85%減らしたと報告（ただし見出しの数字は未公開の設定でのもの）。LingBot-Naviは場所を覚えて言葉の指示で直接のルートを計画し、GOAT-Benchの部分テストで成功率68.60%としています。コード・重み・511場面のデータセットを公開しましたが、地図モデルの重みは非商用ライセンスです。",
+    "kw": "robbyant lingbot map navi ant group ロボット 3d地図 空間記憶 ナビゲーション goat-bench オープンソース embodied ai"
+  },
+  {
     "slug": "deepseek-math-v2",
     "cat": "ai",
     "date": "2026-11-27",
