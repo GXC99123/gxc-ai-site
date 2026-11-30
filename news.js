@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "kt-midm-k-3-0-pro",
+    "cat": "ai",
+    "date": "2026-11-30",
+    "flash": true,
+    "title": "KT、120Bの推論モデル「Mi:dm K 3.0 Pro」を正式発表 1枚のB200 GPUで動き、NVIDIA製モデルを上回ると主張",
+    "summary": "韓国の通信大手KTが11月30日に正式発表した推論モデル。総パラメータ120Bのうち推論時に動くのは約12Bだけで、NVIDIAのB200 GPU 1枚で動きます。KTの主張では総合評価AAII v5でNVIDIAの同規模モデルを3分野で上回ったとしていますが、数字はすべてKT自身の報告で、技術報告書は年内の公開予定です。プレビュー版はToken FactoryとOpenRouterで利用可能です。",
+    "kw": "kt midm k 3.0 pro 韓国 通信 推論モデル moe mamba b200 gpu openrouter token factory 企業 ai エージェント"
+  },
+  {
     "slug": "engineai-awaken-hi-bfm",
     "cat": "ai",
     "date": "2026-11-29",
