@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "engineai-awaken-hi-bfm",
+    "cat": "ai",
+    "date": "2026-11-29",
+    "flash": true,
+    "title": "EngineAI、人型ロボット向け基盤モデル「Awaken-HI」と「EngineAI-BFM」を発表 人の動き5万時間で学び、成功率90%に",
+    "summary": "中国のEngineAIが11月29日に初の開発者会議で発表した、人型ロボットの動きを担う2つの基盤モデル。Awaken-HIは5万時間の全身動作データで学び、初めて見る指示の組み合わせで成功率90%としています（自社の報告）。EngineAI-BFMは機体を越えて使える行動の土台で、35kg超の荷物を載せたまま複雑な地形を歩けるとしています。重みの公開を予定しますが、時期もライセンスも未定です。",
+    "kw": "engineai awaken-hi bfm 人型ロボット ヒューマノイド vla 基盤モデル 全身動作 オープンソース 開発者会議 深セン"
+  },
+  {
     "slug": "robbyant-lingbot-map-2-navi",
     "cat": "ai",
     "date": "2026-11-27",
