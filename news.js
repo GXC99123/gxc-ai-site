@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "mistral-clipstral",
+    "cat": "ai",
+    "date": "2026-11-30",
+    "flash": true,
+    "title": "Mistral AI、画像・動画・多言語テキストを1つにまとめる埋め込みモデル「Clipstral」を発表 12.4億パラメータで検索性能は40億級を上回ると主張",
+    "summary": "フランスのMistral AIが11月30日に発表した埋め込みモデル。画像・動画・多言語テキストを1,024次元の共通の空間にまとめ、画像検索は平均80.2%、動画検索は平均64.0%で、40億までのオープンウェイトのモデルでは最も高い成績としています（Mistral自身の報告）。分類では2位で、別のモデルが上回っています。重みと推論のコードはHugging FaceでApache 2.0のもとに公開され、H100やH200のGPU1枚で動きます。",
+    "kw": "mistral clipstral マルチモーダル 埋め込みモデル 検索 画像検索 動画検索 多言語 オープンウェイト apache hugging face h100 h200"
+  },
+  {
     "slug": "kt-midm-k-3-0-pro",
     "cat": "ai",
     "date": "2026-11-30",
