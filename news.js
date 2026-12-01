@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "amazon-ergo",
+    "cat": "ai",
+    "date": "2026-12-01",
+    "flash": true,
+    "title": "Amazon、「Ergo」を発表 1.1兆パラメータのオープンウェイトモデル、毎秒2,200トークンの速さをうたう",
+    "summary": "Amazonが12月1日にAWS re:Invent 2026で発表したコーディングと企業向けエージェントのための新モデル。総パラメータ1.1兆・1回の処理で動くのは550億パラメータのMoE構造で、重みはHugging Faceで無料公開され、商用製品への組み込みもできます。自社チップTrainium3では1秒あたり400トークン超、新しいTrainium3SRでは最大2,200トークンとしています（Amazon自身の発表）。公開ベンチマークではKimi K3.1 Proに届かない項目もあり、Amazonは「ベンチマークの点数より実際の仕事での速さと安さ」を売りにしています。",
+    "kw": "amazon ergo aws re:invent オープンウェイト 1.1兆パラメータ moe trainium3sr bedrock hugging face コーディング エージェント ベゾス"
+  },
+  {
     "slug": "nvidia-nemotron-4-super",
     "cat": "ai",
     "date": "2026-12-01",
