@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "seed-audio-1-5",
+    "cat": "ai",
+    "date": "2026-11-30",
+    "flash": true,
+    "title": "ByteDance、音声生成モデル「Seed Audio 1.5」を発表 動画を見て6分の音を生成、30言語以上で吹き替え",
+    "summary": "ByteDanceのSeedチームが11月30日に発表した音声生成モデル。動画を参考に、その映像に合ったセリフや効果音、音楽をまとめて生成できます。1回の生成で作れる長さは約2分から約6分に伸び、作った音をセリフ・効果音・音楽の別々のトラックに分けて出せるようになりました。30以上の言語への吹き替えにも対応し、DreaminaやCapCutで使えます。開発者向けAPIは12月2日に火山引擎で公開予定です。",
+    "kw": "bytedance seed audio 音声生成 動画 吹き替え トラック分離 dreamina capcut 火山引擎 volcano 6分 多言語"
+  },
+  {
     "slug": "mistral-clipstral",
     "cat": "ai",
     "date": "2026-11-30",
