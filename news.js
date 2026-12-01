@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "nvidia-nemotron-4-super",
+    "cat": "ai",
+    "date": "2026-12-01",
+    "flash": true,
+    "title": "NVIDIA、「Nemotron 4」を発表 企業向けAIエージェントのオープンモデル、Superは2027年初頭に登場",
+    "summary": "NVIDIAが12月1日にGTC Washington, D.C.で発表した企業向けAIエージェントのためのオープンモデル群。最初に登場するNemotron 4 Superは2027年初頭の提供予定で、コーディング・数学・多言語のベンチマークで同じクラスのモデルと比べて最大5倍の処理速度をうたいます（NVIDIA自身の発表による見込みの数字）。その後UltraとLightningも登場予定。判断専用のNemotron 3.5 Decision、ロボット向けGR00T 2、医療向けCodonFM 5Bなど分野別のモデルも同時に発表されました。",
+    "kw": "nvidia nemotron 4 super ultra lightning オープンモデル エージェント gtc コーディング 企業 ai groot codonfm kumo model risk bench"
+  },
+  {
     "slug": "seed-audio-1-5",
     "cat": "ai",
     "date": "2026-11-30",
