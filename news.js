@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "cellgemma",
+    "cat": "ai",
+    "date": "2026-12-01",
+    "flash": true,
+    "title": "Google DeepMind、「CellGemma」を発表 細胞の薬への反応を予測するオープンモデル、がん治療の研究を加速へ",
+    "summary": "Google DeepMindが12月1日に発表した、人の細胞が薬や遺伝子の変化にどう反応するかを予測するオープンモデル。5億6,400万超の細胞の状態で学習し、Gemma 4 E4Bを土台に1枚のワークステーション用GPUで動きます。学術パートナーとの実験では、100万回超の仮想スクリーニングで選んだ薬により、抵抗性のある甲状腺がん細胞がCAR T免疫療法に感じやすくなりました（実験室での検証）。重みはApache 2.0で公開され、研究用途のみです。",
+    "kw": "google deepmind cellgemma gemma 4 e4b 細胞 創薬 がん car t gpnmb オープンモデル apache hugging face 遺伝子 crispr"
+  },
+  {
     "slug": "amazon-ergo",
     "cat": "ai",
     "date": "2026-12-01",
