@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "caveling-2-mini",
+    "cat": "ai",
+    "date": "2026-11-29",
+    "flash": true,
+    "title": "Caveman、「Caveling-2-Mini」を公開 Inkling-2-Miniの「考えすぎ」を直し、推論トークン43%減で速さ1.71倍に",
+    "summary": "Cavemanが11月29日に公開した、Thinking MachinesのInkling-2-Miniを注意機構だけ追加学習したモデル。最も深く考える設定で精度を100.5%保ちつつ推論トークンを43.1%減らし、答えが完成するまでの時間は平均1.71倍速いとしています（Caveman自身の報告）。重みはApache 2.0でHugging Faceに公開され、もとのモデルの環境にそのまま差し替えられます。",
+    "kw": "caveman caveling-2-mini inkling-2-mini thinking machines 推論モデル 追加学習 注意機構 トークン削減 オープンウェイト apache hugging face コーディング"
+  },
+  {
     "slug": "cellgemma",
     "cat": "ai",
     "date": "2026-12-01",
