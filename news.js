@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "gemini-4-live",
+    "cat": "ai",
+    "date": "2026-12-02",
+    "flash": true,
+    "title": "Google、「Gemini 4 Live」と「Gemini 4 Live Translate」を発表 音声の返答は0.39秒、70以上の言語をその場で翻訳",
+    "summary": "Googleが12月2日に発表したリアルタイム音声モデル。Gemini 4 Liveは最初の音声までの時間を0.39秒に短縮し、前世代の3倍以上速くなりました。Gemini 4 Live Translateは70以上の言語で翻訳の開始を2秒以内にし、どちらもGeminiアプリやGoogle翻訳アプリで同日から提供開始。12月10日発売のスマートグラスにも搭載されます。",
+    "kw": "google gemini 4 live live translate 音声 ai 同時通訳 リアルタイム tau voice スマートグラス google ai studio gemini live api"
+  },
+  {
     "slug": "caveling-2-mini",
     "cat": "ai",
     "date": "2026-11-29",
