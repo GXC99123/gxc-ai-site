@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "stepfun-step-5",
+    "cat": "ai",
+    "date": "2026-12-01",
+    "flash": true,
+    "title": "StepFun、「Step 5」を発表 6000億パラメータの旗艦モデル、匿名で話題の「HungerG」の正体だった",
+    "summary": "中国のStepFunが12月1日に発表したエージェント向け旗艦モデル。総パラメータ6000億・1回に動くのは270億のMoE構造で、文脈は100万トークン。独立機関の知能指数は40で前世代の29から上がり、1タスクあたりの出力トークンは53%減、費用は36%安くなりました（StepFunの発表）。発表前は「HungerG」という匿名のモデルとして1週間で8.6兆トークン使われていました。重みの公開は「近日中」としていますが、時期は未定です。",
+    "kw": "stepfun step 5 hungerg エージェント コーディング moe 600b 27b 知能指数 artificial analysis オープンウェイト qoder opencode openrouter"
+  },
+  {
     "slug": "gemini-4-live",
     "cat": "ai",
     "date": "2026-12-02",
