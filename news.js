@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "molmoweb-2",
+    "cat": "ai",
+    "date": "2026-12-02",
+    "flash": true,
+    "title": "Ai2、「MolmoWeb 2」を公開 ブラウザを操作するオープンなウェブエージェント、27Bが75.3%でClaude Opus 4.6を上回る",
+    "summary": "米国の非営利AI研究機関Ai2が12月2日に公開した、画面を見てブラウザを操作するオープンなウェブエージェント。4B・9B・27Bの3サイズで、アリババのQwen3.5を土台に、実際のウェブサイトでの強化学習で鍛えられました。27Bは実際のサイトでのタスク成功率75.3%で、GLM-5.3-Flashの70.7%、Claude Opus 4.6の65.8%を上回ったとしています（Ai2自身の報告）。危険な指示を断る割合は61.9%から95.5%に上がり、重み・学習データ・学習コードまでApache 2.0で公開されました。",
+    "kw": "ai2 molmoweb 2 allen institute ウェブエージェント ブラウザエージェント qwen3.5 オープンウェイト apache 強化学習 online-mind2web webvoyager odysseys hugging face"
+  },
+  {
     "slug": "stepfun-step-5",
     "cat": "ai",
     "date": "2026-12-01",
