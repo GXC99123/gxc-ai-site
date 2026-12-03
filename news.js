@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "mistral-crashtral",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "Mistral、「Crashtral」を発表 車の衝突変形を数秒で予測する物理AI、4万件の衝突シミュレーションで学習",
+    "summary": "フランスのMistral AIが12月3日に発表した、車の正面衝突の変形を数秒で予測する初の物理基礎モデル。8車種の衝突シミュレーション4万件超で学習し、最大の15億パラメータモデルは車種ごとの専門モデルより変形の誤差が2.7%、塑性ひずみの誤差が4.8%小さいとしています（Mistral自身の報告）。従来の詳細シミュレーションは数時間から最大24時間かかる計算を、ミリメートル単位で予測するとしています。重みの公開は2027年1月を予定しています。",
+    "kw": "mistral crashtral crash dynamics 物理基礎モデル 衝突シミュレーション 車 自動車 安全設計 armadillo トランスフォーマー 有限要素法 stellantis bmw hugging face"
+  },
+  {
     "slug": "molmoweb-2",
     "cat": "ai",
     "date": "2026-12-02",
