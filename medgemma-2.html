@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Google、「MedGemma 2」を発表 医療の道具を使いこなすオープンモデル、スマホでもオフラインで動く | GXCのAIサイト</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" data-page="article" data-slug="medgemma-2" data-cat="ai">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="wrap main">
+    <article class="article cat-ai">
+      <nav class="crumbs" aria-label="パンくずリスト"><a href="index.html">トップ</a><span aria-hidden="true">›</span><a href="ai.html">AI</a></nav>
+      <div class="meta"><span class="pill">AI</span><span class="badge-flash">速報</span><time datetime="2026-12-03">2026.12.03 (木)</time></div>
+      <h1>Google、「MedGemma 2」を発表 医療の道具を使いこなすオープンモデル、スマホでもオフラインで動く</h1>
+      <figure class="article-hero"><img src="images/medgemma-2.jpg" alt="聴診器が光るハートを囲み、点と線のネットワークが広がるパステル調のイラスト"></figure>
+      <p class="lead">Googleは12月3日（木）、医療の現場で使うためのオープンモデル「MedGemma 2」を発表しました。土台はGoogleのオープンモデル「Gemma 4」で、医療の質問に答えるだけでなく、電子カルテから患者の情報を取り出したり、診療の計算をしたり、診療ガイドラインの根拠を示したりと、外部の道具を使いこなすのが最大の特徴です。大きなモデルは病院のサーバー向け、小さなモデルはスマートフォンで完全にオフラインでも動きます。Googleによると、初代のMedGemmaは2025年の公開から1年余りで1,000万回以上ダウンロードされ、1,000を超える派生モデルが生まれました。ただし、診断や治療を直接決めるための医療機器ではなく、開発者が自分の現場に合わせて調整し、検証して使うための土台だ、としています。</p>
+      <aside class="points" aria-label="この記事のポイント">
+        <h2>この記事のポイント</h2>
+        <ul><li>Googleが12月3日（木）、医療向けオープンモデル「MedGemma 2」を発表。土台はGemma 4で、質問に答えるだけでなく外部の道具を呼び出して使う</li><li>電子カルテの規格FHIRやSQLで患者の診療履歴を取り出し、診療の計算式をPythonコードにして実行し、ガイドラインや論文から引用して根拠を示せる</li><li>2つのサイズを用意。26B MoEは総260億パラメータで1回に動くのは40億、80GB以上のGPU1枚で動く。E4Bは実効40億で、4〜5GBの軽量版ならスマホで完全にオフラインでも動く</li><li>Google自身の評価では、道具の使い方の指標で土台のGemma 4を上回った。電子カルテからの情報取得ではE4Bのスコアが2.5倍以上、臨床計算ではE4Bの正答率が相対で56%向上したとしている</li><li>重みはHugging Faceなどで公開済み。ただし土台のGemma 4がApache 2.0なのに対し、MedGemma 2はGoogleの医療向け利用規約「HAI-DEF」の条件のもとで提供される</li></ul>
+      </aside>
+      <div class="article-body">
+        <h2>何が発表されたのか</h2>
+        <p>発表は12月3日、Googleの公式ブログとGoogle Researchの技術ブログ、Google DeepMindの公式Xアカウントの投稿という形で行われました。MedGemma 2は、Googleが医療の開発者向けに作ったオープンモデルの新しい世代で、初代のMedGemmaとその改良版のMedGemma 1.5に続くものです。初代は2025年に公開され、Googleによると、1年余りで1,000万回以上ダウンロードされ、6万人以上の利用者が1,000を超える派生モデルを作り、2,000を超える論文で引用されました。土台の研究はNature Medicineにも掲載されています。</p>
+        <p>今回のMedGemma 2で大きく変わったのは、モデルが「答える」だけでなく「道具を使う」ようになったことです。初代とMedGemma 1.5は、医療の質問への回答や医療画像の読み取りが中心でした。MedGemma 2は、思考の過程をたどる推論と、決まった形で関数を呼び出す仕組みを組み合わせ、足りない情報があると自分で気づいて、適切な道具を呼び出し、その結果をもとに次の判断を進められます。Googleは、MedGemma 2を臨床の現場で働くエージェントの「推論と調整の土台」と位置づけています。</p>
+        <p>提供の形は、初日から幅広い場所で始まっています。重みはHugging Faceで公開され、LiteRT-LM、llama.cpp、Ollama、Unsloth、MLXといった開発者向けの仕組みでも使えます。Google Cloudの利用者は、Gemini platformのModel Gardenから自分の仮想ネットワークの中で試し、調整し、検証してから本番の環境に出すこともできます。使い方の例を集めた「HAI-DEF Cookbook」もGitHubで公開されました。</p>
+        <h2>できること——カルテを読み、計算し、根拠を示す</h2>
+        <p>医療の現場では、1人の患者の情報を知るだけでも、電子カルテ、医療画像の管理システム、薬の相互作用のデータベース、医学論文、病院独自の診療ガイドラインと、複数の情報源を横断する必要があります。MedGemma 2は、こうした情報源を道具として呼び出せるよう設計されています。Googleが挙げた使い方は、大きく3つあります。</p>
+        <p>1つ目は、患者の記録へのアクセスです。MedGemma 2は、医療情報をやり取りするための標準規格「FHIR」や、データベースの操作言語「SQL」の問い合わせ文を自分で作り、権限を与えられた電子カルテから患者の診療履歴や検査結果を取り出して、時間を追って分析できます。Googleの評価では、仮想の電子カルテで複数段階の情報取得や計算、指示をこなす「MedAgentBench」で、土台のGemma 4と比べて26B MoEが相対で6%、E4Bが9%精度が上がった、としています。SQLを使う電子カルテの指標「AgentEHR」では、26B MoEが相対で31%、E4Bが2.5倍以上スコアが上がった、としています。</p>
+        <p>2つ目は、臨床のスコアや計算式の評価です。MedGemma 2は、診療ガイドラインに定められた計算式を実行するためのPythonのコードを自分で書き、開発者が用意した隔離された実行環境で動かして結果を得られます。たとえば、腎臓の働きを評価する「クレアチニンクリアランス」を算出する場合、患者の情報から計算に必要な数値を抜き出し、コードを生成して実行する、という流れです。臨床計算の指標「MedCalc-Bench」では、土台のGemma 4と比べて26B MoEが相対で10%、E4Bが56%正答率が上がった、としています。いずれもGoogle自身の評価による数字です。</p>
+        <p>3つ目は、根拠を示すことです。MedGemma 2は、答えを出すときに、渡された診療ガイドラインや医学文献の該当する部分を引用するように訓練されています。医療の知識は日々更新されるため、モデルが覚えている知識だけで答えるのではなく、最新の資料にあたって根拠を示す、という考え方です。Googleの社内の指標では、根拠づけの精度が土台のGemma 4と比べて26B MoEで相対5%、E4Bで11%上がった、としています。</p>
+        <h2>2つのサイズ——病院のサーバーからスマホまで</h2>
+        <p>MedGemma 2は、使う場所に合わせて2つのサイズが用意されています。大きいほうの「MedGemma 2 26B MoE」は、病院のオンプレミスサーバーやプライベートクラウド、自分の環境での運用を想定したモデルです。総パラメータは260億ですが、1つのトークンを処理するたびに動くのは40億だけで、MoE（Mixture of Experts）という「必要な専門家だけを動かす」仕組みを使っています。16bit精度での推論には約58GBのメモリが必要で、80GB以上のGPU1枚、たとえばNVIDIAのRTX PRO 6000やH100、A100で動きます。Googleによると、40億のモデルよりはるかに多くの臨床能力を持ち、260億の密なモデルより速く応答できる、としています。</p>
+        <p>小さいほうの「MedGemma 2 E4B」は、実効40億パラメータのモデルで、スマホやタブレット、ノートPC、オフラインの診療所の端末での動作を想定しています。16bit精度では約18GBのメモリが必要で、24GB以上のGPU1枚、たとえばNVIDIAのL4やRTX 4090、24GB以上のMacBook Proで動きます。さらに、4bitと8bitを組み合わせた混合精度の版では約4〜5GBまで抑えられ、GoogleのPixel 11 ProやSamsungのGalaxy S26といったスマートフォンでも動作します。通信が届かない場所でも、患者のデータを外に出さずにその場で使えるのが利点です。GoogleのLiteRT-LMの公開情報では、Pixel 11 ProのTPUで毎秒18.2トークン、Galaxy S26 UltraのGPUで毎秒17.2トークンの速度が報告されています。</p>
+        <p>2つのサイズとも、テキストと画像を扱えるマルチモーダルなモデルです。土台のGemma 4の画像の読み取り機能をそのまま使っており、医療画像の分析にも対応します。ただし、画像の分類や検索のような、文章を作らない用途には、Googleは別に用意されたMedSigLIPの利用をすすめています。</p>
+        <h2>気をつけたい点</h2>
+        <p>まず、ベンチマークの数字はすべてGoogle自身の評価で、しかも相対値が中心だ、という点です。MedAgentBenchやAgentEHR、MedCalc-Benchの改善率は、土台のGemma 4と比べた相対的な伸びとして示されており、絶対値の多くは公表されていません。報道によると、MedAgentBenchでは26B MoEの86.3%に対し、土台のGemma 4 26Bは81.3%だった、とされていますが、ほかの指標の絶対値は明らかになっていません。さらに、スマホ向けの4〜5GBの軽量版については、速度とメモリの数字は示されているものの、精度の数字は公表されていない、と報じられています。軽量版の16bit版が基準になるため、使う側が自分の環境で精度を確かめる必要があります。</p>
+        <p>次に、ライセンスの条件です。土台のGemma 4はApache 2.0という広く使われているオープンなライセンスですが、MedGemma 2の重みはGoogleの医療向け利用規約「HAI-DEF」（Health AI Developer Foundations）と、別に定められた禁止用途ポリシーのもとで提供されます。Hugging Faceでの入手には、これらの条件への同意が必要です。Googleの説明では、HAI-DEFの条件には、Googleが医療機器の製造者とみなされるような使い方を禁じる内容も含まれています。Apache 2.0のモデルと同じ感覚で使えるわけではない、という点は押さえておく必要があります。</p>
+        <p>また、MedGemma 2はそのまま診断や治療に使える医療機器ではありません。Googleは、MedGemma 2を医療向けアプリケーションを作るための出発点と位置づけ、開発者が医療従事者の監督のもとで、自分の現場に合わせて調整し、安全性と有効性を検証する必要がある、と明記しています。モデルの出力はあくまで予備的なもので、独立した検証と臨床的な確認が必要だ、ともしています。インドの全インド医科大学（AIIMS）デリーが、外来のトリアージや皮膚科のスクリーニングへの応用を検討している、と報じられていますが、これも開発と評価の段階の話です。</p>
+        <h2>ふつうのユーザーにとっての意味</h2>
+        <p>ふつうのユーザーにとって、MedGemma 2の発表でいちばん身近なのは、「医療のAIが、質問に答える道具から、現場の仕事を手伝う道具へ変わりつつある」ということです。たとえば、診療所の受付で患者の来院理由を整理したり、看護師が診療ガイドラインに沿った確認をしたりする場面で、AIがカルテや資料を自分で調べ、根拠を示しながら手伝う、という使い方が想定されています。スマホでオフラインでも動くモデルがあれば、通信の届きにくい地域や、患者のデータを外に出せない現場でも、同じ仕組みを使えます。</p>
+        <p>もう1つは、オープンなモデルが医療の現場に入ることで、開発の主導権が病院や地域の側に移りやすくなる、ということです。MedGemma 2は、患者のデータがある場所で動かせるため、データを外部のサービスに送らずに使えます。初代のMedGemmaが1,000を超える派生モデルを生んだように、今回のモデルも、各国の言語や各病院の診療の流れに合わせた派生モデルが生まれる可能性があります。Googleは、開発者向けのフォーラムや作例集を用意し、作ったものを紹介する場も設けています。</p>
+        <p>とはいえ、医療のAIは、間違えたときの代償が大きい分野です。今回の発表は、あくまで開発者向けの土台の公開で、患者が直接使うサービスではありません。まずは開発者が自分の現場で試し、精度と安全性を確かめる段階です。MedGemma 2が「現場で使える道具」として定着するかどうかは、これから生まれるアプリケーションと、その検証の積み重ねで決まります。</p>
+        <h2>出典</h2>
+        <p>Googleの公式ブログ「Introducing MedGemma 2: our most advanced open model for healthcare」（2026年12月3日）、Google Researchの技術ブログ「Introducing MedGemma 2: Our most capable open model for health AI developers」（2026年12月3日）、Google DeepMindの公式Xアカウント（@GoogleDeepMind）の発表投稿（2026年12月3日）、GIGAZINE「Googleが医療特化型AI『MedGemma 2』を公開」（2026年12月4日）、The Decoder「Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers」（2026年12月3日）、Moneycontrol「Google launches MedGemma 2 AI model for healthcare」（2026年12月4日）をもとにしています。性能と仕様の数字はGoogleの発表と技術ブログによるもので、ベンチマークの比較はGoogle自身の評価によるものです。XではGoogle DeepMindの公式アカウントの発表投稿を確認し、記事の根拠として使いました。個人の感想の投稿は出典に含めていません。</p>
+      </div>
+    </article>
+    <section id="related" aria-label="関連記事"></section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</div>
+<script src="news.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
