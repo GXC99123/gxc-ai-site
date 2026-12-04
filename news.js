@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "minimax-m4",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "MiniMax、「M4」を発表 2.74兆パラメータの旗艦モデル、オープンウェイト首位で中国製チップでも高速に",
+    "summary": "中国のMiniMaxが12月3日に発表した旗艦モデル。総パラメータ2.74兆・1回に動くのは66BのMoE構造で、文脈は100万トークン。MiniMaxの技術報告書ではオープンウェイト同士の比較で30ベンチマークのうち27で首位になり、パソコン操作のOSWorld v2.1は80.0でClaude Opus 5.5の81.8に迫り、金融のFrontier Financeは64.1でOpus 5.5を上回ったとしています（MiniMax自身の報告）。HuaweiのAscend 950DTでは1チップあたり毎秒1,589トークンと報告。API料金は入力が100万トークンあたり0.80ドル。重みはまだ公開されておらず、数週間以内の公開を目指すとしています。",
+    "kw": "minimax m4 2.74兆パラメータ moe オープンウェイト 100万トークン ascend 950dt msa2 mflashkv エージェント コーディング 金融 agent arena"
+  },
+  {
     "slug": "mistral-crashtral",
     "cat": "ai",
     "date": "2026-12-03",
