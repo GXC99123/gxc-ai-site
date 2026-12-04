@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "medgemma-2",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "Google、「MedGemma 2」を発表 医療の道具を使いこなすオープンモデル、スマホでもオフラインで動く",
+    "summary": "Googleが12月3日に発表した医療向けオープンモデル。Gemma 4を土台に、電子カルテのFHIRやSQLでの情報取得、診療の計算式のコード実行、ガイドラインからの引用と、外部の道具を使いこなすのが特徴です。26B MoEは総260億・1回に動くのは40億で80GB以上のGPU1枚、E4Bは実効40億で4〜5GBの軽量版ならスマホで完全オフラインでも動きます。Google自身の評価では、電子カルテからの情報取得でE4Bのスコアが2.5倍以上、臨床計算でE4Bの正答率が相対56%向上したとしています。重みはHugging Faceなどで公開されましたが、ライセンスはGoogleの医療向け利用規約HAI-DEFのもとです。",
+    "kw": "google medgemma 2 医療 ai オープンモデル gemma 4 電子カルテ fhir オフライン スマホ hai-def 診療 臨床"
+  },
+  {
     "slug": "minimax-m4",
     "cat": "ai",
     "date": "2026-12-03",
