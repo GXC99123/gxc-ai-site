@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "qwen4-35b-a3b",
+    "cat": "ai",
+    "date": "2026-12-04",
+    "flash": true,
+    "title": "Alibaba、「Qwen4-35B-A3B」を公開 100万トークンの文脈を持つオープンウェイト、3Bだけ動かして旗艦級に迫る",
+    "summary": "AlibabaのQwenチームが12月4日に公開した、Qwen4ファミリー初のオープンモデル。テキスト・画像・動画を読み取るマルチモーダルなMoE構造で、主なパラメータ約350億のうち1トークンあたり動くのは約30億、文脈はネイティブで約100万トークンです。Qwen自身の発表では12のベンチマークで前世代のQwen3.8-27Bに10勝1分け1敗、より大きなQwen3.8-Flash-Nextとは6勝6敗で互角としています（Qwen自身の報告）。Apache 2.0でHugging FaceとModelScopeに公開され、4ビット量子化なら32GBメモリのMacでも動くとする報告があります。Qwen CloudのAPI料金は入力が100万トークンあたり0.06ドルとされています。",
+    "kw": "alibaba qwen4 qwen4-35b-a3b オープンウェイト moe マルチモーダル 100万トークン apache hugging face ローカル 量子化 gguf"
+  },
+  {
     "slug": "medgemma-2",
     "cat": "ai",
     "date": "2026-12-03",
