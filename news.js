@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "google-pillowfort",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "Google、ゲーム作りの実験ツール「Pillowfort」を公開 Gemini 4でアイデアやスケッチから2D・3Dゲームに、日本も対象",
+    "summary": "Google Labsが12月3日に公開した、Gemini 4を使ったゲーム作りの実験ツール。アイデアや手描きのスケッチから遊べる2D・3Dゲームを作れ、ゲームを止めて画面に直接丸やメモを描き込んで修正を指示できます。作ったゲームはリンク共有、リミックス、ZIPでの書き出しに対応し、数カ月以内にGoogleのPlaygroundへの直接公開も予定されています。米国、インド、日本など7カ国の18歳以上が対象で、プレビューは無料ですが生成には回数制限があります。",
+    "kw": "google pillowfort google labs gemini 4 ゲーム作り ゲーム開発 2d 3d リミックス ブラウザ ustwo plai playground 実験ツール"
+  },
+  {
     "slug": "openeurollm-prelude-9b",
     "cat": "ai",
     "date": "2026-12-03",
