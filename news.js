@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "openeurollm-prelude-9b",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "OpenEuroLLM、「Prelude 9B」を公開 欧州初のフルオープンな基盤モデル、重みも学習データもApache 2.0で",
+    "summary": "EUの資金で運営される研究コンソーシアムOpenEuroLLMが12月3日に公開した初の公式モデル。約90億パラメータのテキスト専用ベースモデルで、イタリアのスーパーコンピューターLeonardoで1,024基のGPUを使い、約10兆トークン、35言語で学習しました。重みに加えて、学習データ、学習コード、学習ログ、評価結果までApache 2.0で公開した「フルオープン」な点が特徴です。OpenEuroLLM自身の評価では多言語のベンチマークで同規模の最強クラスに並び、英語ではQwen3.5 9Bに及びません。指示に従う調整や安全対策はされていないため、そのままチャットボットとしては使えず、指示対応版は数週間以内の公開予定です。",
+    "kw": "openeurollm prelude 9b ヨーロッパ eu オープンモデル ベースモデル apache leonardo スーパーコンピューター 10兆トークン 35言語 学習データ hugging face"
+  },
+  {
     "slug": "qwen4-35b-a3b",
     "cat": "ai",
     "date": "2026-12-04",
