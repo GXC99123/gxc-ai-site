@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "flux-3-1-image",
+    "cat": "ai",
+    "date": "2026-12-03",
+    "flash": true,
+    "title": "Black Forest Labs、「FLUX 3.1 Image」を発表 1メガピクセルの画像を約3秒で生成・編集",
+    "summary": "ドイツのBlack Forest Labsが12月3日に発表した画像生成・編集モデル。1メガピクセルの画像を約3秒、16メガピクセル（4K相当）を15秒未満で作れるとしています。マスクで指定した部分だけの編集、色を16進数で指定して変える機能、最大10枚の参考画像で見た目をそろえる機能、画像の中の文字の書き換えや翻訳に対応。料金は1メガピクセルあたりFastが0.015ドル、Qualityが0.030ドルで、機能は両モードで同じです。同社の発表では第三者の評価ランキングでGoogleのNano Banana 2.1を上回ったとしており、独立した評価サイトのArtificial Analysisでは画像生成7位、画像編集8位です。重みの公開はなく、12月17日まで50%引きの発売記念割引があります。",
+    "kw": "black forest labs flux 3.1 image 画像生成 画像編集 3秒 4k マスク編集 文字編集 ナノバナナ nano banana artificial analysis"
+  },
+  {
     "slug": "openai-anthropic-crypto-weakness",
     "cat": "ai",
     "date": "2026-12-05",
