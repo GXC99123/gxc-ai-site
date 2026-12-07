@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "cohere-transcribe-2",
+    "cat": "ai",
+    "date": "2026-12-07",
+    "flash": true,
+    "title": "Cohere、「Transcribe 2」と「Transcribe 2 Nano」を発表 オープンな音声認識で誤り率トップ、日本語を含む14言語に対応",
+    "summary": "カナダのCohereが12月7日に発表した音声認識モデル。Transcribe 2は英語の誤り率4.39%で公開モデルでは最も低く、Nanoは4億5,000万パラメータでノートパソコンやスマホでも動きます。日本語を含む14言語に対応し、単語ごとのタイムスタンプ、言語の自動検出、「そのまま」と「きれいに」の2つの書き起こしモードを新たに搭載。重みはApache 2.0で公開され、処理速度は実時間の8,700倍以上とされています。数字はすべてCohere自身の評価によるものです。",
+    "kw": "cohere transcribe 2 nano 音声認識 文字起こし asr オープンウェイト apache hugging face 日本語 タイムスタンプ 言語検出 ディクテーション whisper"
+  },
+  {
     "slug": "openai-poincare-4d",
     "cat": "ai",
     "date": "2026-12-04",
