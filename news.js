@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "multiverse-ash",
+    "cat": "ai",
+    "date": "2026-12-04",
+    "flash": true,
+    "title": "Multiverse Computing、ロボット向けAI「Ash」を発表 約60%小さくして8GBのJetsonで動く",
+    "summary": "スペインのMultiverse Computingが12月4日に発表したロボット向けAIモデル。Physical Intelligenceの公開モデル「π0.5」を圧縮技術CompactifAIで約60%小さくし、Ash-Droid（15.1億パラメータ）とAsh-Libero（14.6億パラメータ）の2種類を用意しました。8GBのJetson Orin Nano Superで1秒に約4回の判断ができ、元のモデルは同じ条件ではメモリに収まりませんでした。Multiverse Computing自身のシミュレーションでは、MolmoSpacesで30.8%（元は20.5%）、RoboLabで41.8%（元は30.6%）、LIBERO-PROで58.1%（元は53.7%）と元のモデルを上回りましたが、すべてシミュレーションでの結果で、実際のロボットでの検証はまだありません。商用利用は年間売上2,000万ドル未満の組織だけが無料です。",
+    "kw": "multiverse computing ash ロボット vla pi0.5 compactifai jetson orin nano super 圧縮 エッジ hugging face molmoweb libero"
+  },
+  {
     "slug": "nvidia-10q-delay",
     "cat": "info",
     "date": "2026-12-04",
