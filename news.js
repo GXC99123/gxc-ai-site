@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "interoperable-context",
+    "cat": "ai",
+    "date": "2026-12-07",
+    "flash": true,
+    "title": "OpenAI・NVIDIA・Microsoft・Notion、AIエージェントの「コンテキスト」を持ち運べる標準へ 「Interoperable Context」始動、MCPの生みの親Anthropicは不在",
+    "summary": "OpenAI、NVIDIA、Microsoft、Notionの4社が12月7日に共同書簡「Interoperable Context」を公開し、エージェントに教えた知識ベースやスキル、プラグイン、指示を別の会社のエージェントでも使えるようにする共通規格づくりに取り組むと発表しました。土台にするのはMCP、AGENTS.md、Agent Skills、Agent Pluginsの4つの既存規格です。会話の履歴や記憶、個人に合わせた調整は対象外としています。新しい仕様や日程はまだ示されておらず、MCPを作ったAnthropicとAgent2Agentを持つGoogleは署名していません。",
+    "kw": "interoperable context openai nvidia microsoft notion エージェント 標準規格 mcp agents.md agent skills agent plugins anthropic google 持ち運び コンテキスト"
+  },
+  {
     "slug": "cohere-transcribe-2",
     "cat": "ai",
     "date": "2026-12-07",
