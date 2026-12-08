@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "muse-ember-1-1",
+    "cat": "ai",
+    "date": "2026-12-08",
+    "flash": true,
+    "title": "Meta、「Muse Ember 1.1」を発表 小さなAIが賢くなって1タスク約半額に ただし「作り話」は増えた",
+    "summary": "Metaが12月8日に発表した最も小さなMuseモデル。Artificial Analysisの総合指標は41で前世代の36、Claude Haiku 5.5の37、GPT-6 Lunaの28を上回り、1タスクあたりのコストは約0.077ドルで前世代の約半分になりました。料金は入力が100万トークンあたり0.07ドル、出力が0.35ドルで30%値下げされ、12月15日までは無料です。ただし知識を問うテストでは幻覚率が17.4%から24.2%に上昇したとArtificial Analysisが報告しています。",
+    "kw": "meta muse ember 1.1 小型モデル エージェント コーディング 料金値下げ artificial analysis 幻覚率 muse code スパースアテンション"
+  },
+  {
     "slug": "spirit-v1-8",
     "cat": "ai",
     "date": "2026-12-08",
