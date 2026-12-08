@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "spirit-v1-8",
+    "cat": "ai",
+    "date": "2026-12-08",
+    "flash": true,
+    "title": "Spirit AI、ロボット向け基盤モデル「Spirit v1.8」をオープンソースで公開 500時間の学習データで前世代の5,000時間を上回る",
+    "summary": "北京のSpirit AIが12月8日に公開したロボット向け基盤モデル。500時間の事前学習データで、前世代Spirit v1.5が5,000時間で出したよりも低い動作予測誤差を達成したとしています。自社の家庭用ロボットMoz1での実機評価では、見たことのない66の場面で40.4%のゼロショット成功率でした。コードはMITライセンス、重みはApache 2.0で公開されていますが、数字はすべてSpirit AI自身の評価によるものです。",
+    "kw": "spirit ai spirit v1.8 ロボット embodied ai 家庭用ロボット moz1 オープンソース データ効率 ゼロショット qwen3-vl franka hugging face github"
+  },
+  {
     "slug": "interoperable-context",
     "cat": "ai",
     "date": "2026-12-07",
