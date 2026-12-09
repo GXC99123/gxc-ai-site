@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "nano-banana-3",
+    "cat": "ai",
+    "date": "2026-12-08",
+    "flash": true,
+    "title": "Google、「Nano Banana 3」を発表 画像をレイヤーに分けて1つずつ編集、透過背景やSVG出力にも対応",
+    "summary": "Googleが12月8日に発表した画像生成・編集モデル。画像の中の物だけをタップで選んで編集したり、1枚の画像を背景・物・文字のレイヤーに分解したり、透過背景で書き出したりできます。16進数カラーコードでの色指定やフォント名での文字スタイル指定、APIとGoogle FlowでのSVG出力にも対応。出力はネイティブで1K・2K、アップスケールで4K・8Kで、Gemini APIの料金は1Kの画像1枚あたり0.0336ドルです。発表文にベンチマークの数字はなく、性能の主張はGoogle自身の説明によるものです。",
+    "kw": "google nano banana 3 画像生成 画像編集 レイヤー 透過背景 svg gemini gemini api synthid c2pa adobe figma"
+  },
+  {
     "slug": "muse-ember-1-1",
     "cat": "ai",
     "date": "2026-12-08",
