@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "gemini-agent-workspace-minis",
+    "cat": "ai",
+    "date": "2026-12-09",
+    "flash": true,
+    "title": "Google、「Gemini agent」をWorkspaceへ全世界展開 専門エージェント「minis」は自分のメールアドレスを持つ同僚に",
+    "summary": "Googleが12月9日に発表した、仕事向けAIエージェントの全世界展開。Gmail、Docs、Sheets、Slides、Chat、Driveをまたいで、目標を伝えるだけで複数段階の仕事を進め、ノートパソコンを閉じてもクラウドで作業が続きます。専門エージェント「minis」もプレビュー開始し、チーム用minisは専用のWorkspaceアカウントとメールアドレスを持ちますが、初期状態では私的データへのアクセスはゼロです。土台はGemini 4 Neonに最適化され、管理者が許可すればClaude Opus 5.5／Sonnet 5.5も使え、OpenAIのモデルは翌週にプレビュー予定。まず新規のBusiness Standard／Plus契約者からで、既存顧客は今後数週間で順次、個人向けGoogle Oneや教育向けは初期展開の対象外です。",
+    "kw": "google gemini agent minis workspace gmail docs sheets エージェント mcp claude opus sonnet openai gemini 4 neon 仕事効率化"
+  },
+  {
     "slug": "midjourney-v9",
     "cat": "ai",
     "date": "2026-12-09",
