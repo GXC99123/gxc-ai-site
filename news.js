@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+    "slug": "alphafold-kinome",
+    "cat": "ai",
+    "date": "2026-12-10",
+    "flash": true,
+    "title": "Google DeepMind、「AlphaFold Kinome」を発表 細胞の「配線図」を予測し、1億5,000万件超の予測を無料公開",
+    "summary": "Google DeepMindが12月10日に発表した、キナーゼがどのタンパク質のどこにリン酸の目印を付けるかを予測するモデル。AlphaFold 3を土台に、キナーゼと標的タンパク質全体と補助因子を3Dで一緒にモデル化します。既知のリン酸化部位の95%超で担当キナーゼが分かっていない空白を狙い、学習に使っていないヒトの部位では正しいキナーゼが372候補中おおむね上位12位以内に入ったとしています（Google DeepMind自身の評価）。ヒトとマウスだけで学習しながら分裂酵母でも順位の中央値が109候補中4位で、生きた酵母での実験でも新たな予測の一部が裏付けられました。ヒトを含む6種、1億5,000万件超の予測をAlphaFold Databaseで非商用研究向けに無料公開していますが、論文は査読前のプレプリントです。",
+    "kw": "google deepmind alphafold kinome alphafold 3 キナーゼ リン酸化 タンパク質 仮想細胞 embl-ebi alphafold database 分裂酵母 ark1 がん 創薬"
+  },
+  {
     "slug": "gemini-agent-workspace-minis",
     "cat": "ai",
     "date": "2026-12-09",
