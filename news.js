@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+      "slug": "claude-duet",
+      "cat": "ai",
+      "date": "2026-12-10",
+      "flash": true,
+      "title": "Anthropic、「Claude Duet」を正式展開 頼む前にメールと予定を確認して動く先回り型エージェント、日本含む150カ国超へ",
+      "summary": "Anthropicが12月10日（米国時間）に発表した、仕事向け先回り型エージェント「Claude Duet」の正式展開。研究プレビューを終えて待機リストを撤廃し、日本を含む150を超える国と地域でPro、Max、Ultra、Teamプラン向けに提供されます。専用アプリがメールやカレンダーを日中確認して頼まれる前に仕事を拾い、毎朝その日の優先事項をまとめた報告も届きます。標準モデルはClaude Opus 5.5で、クラウド上の専用コンピューターで動くため席を外している間も作業が続きます。承認を求める頻度は約3分の1減りましたが、利用量はClaudeやClaude Codeと同じ上限から差し引かれ、EEA・英国・スイスはまだ対象外です。",
+      "kw": "anthropic claude duet 先回り エージェント 業務ai メール カレンダー 朝の報告 opus 5.5 claude code 承認 待機リスト"
+  },
+  {
     "slug": "alphafold-kinome",
     "cat": "ai",
     "date": "2026-12-10",
