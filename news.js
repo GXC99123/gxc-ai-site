@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+      "slug": "gemini-transcribe-1",
+      "cat": "ai",
+      "date": "2026-12-10",
+      "flash": true,
+      "title": "Google、「Gemini Transcribe 1」と「Live 1」を発表 最大8時間の録音を文字起こし、YouTubeの自動字幕にも同日から",
+      "summary": "Googleが12月10日（米国時間）に発表した文字起こし特化モデル2種。Transcribe 1は日本語を含む93言語で最長8時間の録音を1回で処理し、単語単位のタイムスタンプに対応。15分未満の録音では最大8人の話者を区別できます。Live 1は日本語を含む88言語のリアルタイム向けで、8kHzの電話音声や雑音の中の短い返答、英数字の読み上げに強めたとしています。Artificial Analysisの測定ではTranscribe 1の単語誤り率は従来の2.6％から約2.2％へ、Live 1は約2.6％で全体3位。有料APIの目安は1時間あたり約0.19ドルと約0.38ドルで従来より値下げされ、Geminiアプリとショート動画を含むYouTubeの自動字幕にも同日から導入されました。",
+      "kw": "google gemini transcribe 1 live 1 文字起こし 音声認識 asr youtube 自動字幕 geminiアプリ 日本語 93言語 8時間 話者分離 タイムスタンプ artificial analysis voice arena"
+  },
+  {
       "slug": "claude-duet",
       "cat": "ai",
       "date": "2026-12-10",
