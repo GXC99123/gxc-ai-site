@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+        "slug": "gpt-6-3-astra",
+        "cat": "ai",
+        "date": "2026-12-11",
+        "flash": true,
+        "title": "OpenAI、「GPT-6.3 Astra」を発表 音と動きをそのまま理解し、1日以上考え続ける「Persistentモード」も",
+        "summary": "OpenAIが12月11日（米国時間）に発表した旗艦モデル。前世代から1カ月足らずの更新で、Astraとして初めて音声と動画の動きを文字起こしや静止画に頼らず直接理解できます。1時間の動画への質問を測るLVBenchでは正答率90.6％で、1回答あたりの推定コストは5.11ドルから0.26ドルへ下がったとされています。CodexとResponses APIの「Persistentモード」は1つの依頼に数時間から1日以上かけられ、OpenAI自身の内部評価では未解決だった難しい数学の問題の正答が67.3％から78.5％へ上がりました。API料金は入力8ドル・出力40ドル（100万トークンあたり）で据え置き、Plus・Pro・Businessの利用量は3倍に。ただし第三者評価では幻覚率の上昇も報告されています。",
+        "kw": "openai gpt-6.3 astra 旗艦モデル 音声理解 動画理解 persistentモード codex responses api chatgpt terminal-bench lvbench artificial analysis 幻覚率"
+  },
+  {
       "slug": "gemini-transcribe-1",
       "cat": "ai",
       "date": "2026-12-10",
