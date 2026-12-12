@@ -1,6 +1,15 @@
 /* 記事の一覧データ(build.js が articles.js から自動で作ります。直接は編集しません) */
 window.GXC_NEWS = [
   {
+      "slug": "cloudflare-clef-2",
+      "cat": "ai",
+      "date": "2026-12-11",
+      "flash": true,
+      "title": "Cloudflare、判断モデル「Clef 2」を発表 文章を書かず約0.1秒で答えを選び、画像は最大32枚まで",
+      "summary": "Cloudflareが12月11日に提供開始した判断モデルの第2世代。文章を書く代わりに、文章・JSON・画像と選択肢を渡すと各選択肢の確率を1回の処理で返します。典型的な依頼への応答は約100ミリ秒で、入力の長いベンチマークでは前世代より1.9〜2.7倍速いとされています（Cloudflare自身の測定）。画像は1回で最大32枚まで読め、料金は入力100万トークンあたり0.24ドルで据え置き、出力は無料です。土台はQwen4系のMoEで、重みはApache 2.0で公開されています。分類や推論のベンチマークでは前世代から大きく伸びましたが、ツール選びなど一部では他モデルに及ばない項目も残ります。同日、自社製推論エンジンInfireのオープンソース化も発表されました。",
+      "kw": "cloudflare clef 2 判断モデル decision model workers ai system one qwen4 画像32枚 apache hugging face infire 推論エンジン 振り分け 分類"
+  },
+  {
     "slug": "anthropic-model-7-risk-update",
     "cat": "ai",
     "date": "2026-12-10",
